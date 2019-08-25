@@ -11,3 +11,7 @@ Capping machines differ in terms of applications and features. Some cappers are 
 **Features**
 
 In terms of features, cappers that are aseptic or sanitary are easy to clean and are designed to inhibit the growth or presence of pathogenic microorganisms. Capping equipment may be portable, made of stainless steel, designed for use in hazardous locations, or equipped with a feeder.
+**What is Mechatronics?**
+
+WHAT IS MECHATRONICS?
+In the early 1970s, Japanese industry coined the word 'Mechatronics' in relation to the development of the world's first industrial robots. Robotics has since come to be regarded as a generic term, and yet it forms only a subset of Mechatronics, which still lacks recognition in some quarters as an indigenous term in our technological vocabulary. 'Mechatronics ' is a natural choice for explaining a process that seeks, from the outset, to generate definitive engineering system solutions, which are inextricably bound by those integrating technologies associated with the inveterate mechanical, electronic and computer based disciplines.
