@@ -14,5 +14,5 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 
 **What is Mechatronics?**
 
-WHAT IS MECHATRONICS?
+
 In the early 1970s, Japanese industry coined the word 'Mechatronics' in relation to the development of the world's first industrial robots. Robotics has since come to be regarded as a generic term, and yet it forms only a subset of Mechatronics, which still lacks recognition in some quarters as an indigenous term in our technological vocabulary. 'Mechatronics ' is a natural choice for explaining a process that seeks, from the outset, to generate definitive engineering system solutions, which are inextricably bound by those integrating technologies associated with the inveterate mechanical, electronic and computer based disciplines.
