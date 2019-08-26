@@ -24,4 +24,11 @@ Mechatronics is a branch of engineering that focuses on designing, manufacturing
 A machine that converts DC electrical power into mechanical power is known as a Direct Current motor.DC motor working is based on the principle that when a current carrying conductor is placed in a magnetic field, the conductor experiences a mechanical force.
  It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
 
+**Stepper motor and it's principle**
+
+
+STEPPER MOTORS are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time.
+
+The operation of this motor works on the PRINCIPLE that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
+
 
