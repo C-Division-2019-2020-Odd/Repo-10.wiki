@@ -17,3 +17,11 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 
 In the early 1970s, Japanese industry coined the word 'Mechatronics' in relation to the development of the world's first industrial robots. Robotics has since come to be regarded as a generic term, and yet it forms only a subset of Mechatronics, which still lacks recognition in some quarters as an indigenous term in our technological vocabulary. 'Mechatronics ' is a natural choice for explaining a process that seeks, from the outset, to generate definitive engineering system solutions, which are inextricably bound by those integrating technologies associated with the inveterate mechanical, electronic and computer based disciplines.
 Mechatronics is a branch of engineering that focuses on designing, manufacturing and maintaining products that have both mechanical and electronic components. The term was coined in 1969 by engineer Tetsuro Mori to describe the synergy that exists between electrical control systems and the mechanical machines they regulate. Since then, the meaning of the term has broadened to include the integration of multiple other disciplines, including computer engineering, systems engineering and programming.
+
+**DC motor and it's principle**
+
+
+A machine that converts DC electrical power into mechanical power is known as a Direct Current motor.DC motor working is based on the principle that when a current carrying conductor is placed in a magnetic field, the conductor experiences a mechanical force.
+ It works on the principle of Lorentz Law, which states that “the current carrying conductor placed in a magnetic and electric field experience a force”.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
+
+
