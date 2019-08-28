@@ -29,6 +29,6 @@ A machine that converts DC electrical power into mechanical power is known as 
 
 **STEPPER MOTORS** are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time.
 
-The operation of this motor works on the PRINCIPLE that unlike poles attract each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
+The operation of this motor works on the PRINCIPLE that **unlike poles attract each other and like poles repel each other**. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
 
 
