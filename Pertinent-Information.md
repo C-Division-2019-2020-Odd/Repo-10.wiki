@@ -6,6 +6,7 @@
 
 *Beverage* and *water containers* are used in various sizes and shapes worldwide and accordingly there is great diversity in container closures.So it becomes a mandatory thing to have a machine to cap those bottles.We are supposed to design a bottle capping machine as asked by our client.
 
+
 **WHAT IS BOTTLE CAPPING MACHINE?**
 
 **Capping machines** are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic. Manual capping machines aid in the setting or holding of products. Operators are responsible for most controls and activities. Semi-automatic capping machines allow a single operator to perform routine activities quickly and accurately. These cappers help with both placement and packaging. Automatic capping machines perform activities without operator intervention. In fully-automatic applications, operator involvement is limited to the replenishment of packaging components.
@@ -15,6 +16,7 @@
 **Applications**
 
 Capping machines differ in terms of applications and features. Some cappers are designed for industrial or general packaging operations. Others are designed for agricultural, chemical, cosmetic, or food and beverage processing applications. Capping machines for household products, medical and military-related products, paints and coatings, and pharmaceutical products are also available.
+
 
 **Features**
 
@@ -43,11 +45,10 @@ APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap 
 
 
 
-
-
 ## 4.Wheel Plugger Capper Machine
 
 Plugging machines work by aligning the plugs with the opening in the container, then pressing them into place. The plugs themselves are held in a rotating wheel and as the wheel spins while the bottles pass through on a conveyer, the plugs are inserted into the container at a steady, consistent rate, so that your packaging line produces a high volume of product in a small amount of time. The vertical wheel placer is synchronized with a timing screw indexer, and is able to fit the plugs securely into the containers.
+
 
 ## 5.Crown Corking Machine
 It is a sort of hand press in which a small cavity with magnet is made on the chuck to hold Crown Cork. The bottle is placed on a specially built plateform, so that Crown Cork head when pressed, automatically comes in the Centre of Bottle. Bottle after filling the Content is placed on the plateform and one Crown Cork is Placed on the head, by simple hand pressure the Crown Cork is pressed on the Bottle and secured on the bottle making it leak proof. It gives a prefect sealing and bottles can be preserved for long with this method of Sealing.
@@ -77,6 +78,7 @@ Mechatronics is a branch of engineering that focuses on designing, manufacturing
 * -. EHOW.COM
 * -. THESPRUCE.com
 
+
 **SOME MAJOR COMPONENTS OF OUR PROJECT AND THEIR PRINCIPLES**
 
 They are as follows.
@@ -93,6 +95,7 @@ A machine that converts DC electrical power into mechanical power is known as 
 **STEPPER MOTORS** are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time.
 
 The operation of this motor works on the PRINCIPLE that **unlike poles attract each other and like poles repel each other**. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
+
 
 ## **Arduino Kit**
 
