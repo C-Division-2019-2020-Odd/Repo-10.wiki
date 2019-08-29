@@ -127,6 +127,8 @@ Sensor is a transducer or electromechanical device that converts a mechanical ch
 |7. |Switches & pots|Shafts & Sprockets|                                                                       
 |8.|Aurdino,HMI's, & Controllers | Guarding Clamps & Hardware|
 
+### Estimated cost of the project is ₹2500
+
 **Table 2 Styling Guide.**
 
 |Serial No.|Styling Guide|Example|
@@ -140,7 +142,7 @@ http://www.cappingmachine.com
 https://www.kwt-auto.com/product-One-Head-Auto-Capping-Machine-KWT-150-180.html
 https://www.google.com/amp/s/whatis.techtarget.com/definition/mechatronics%3famp=1
 
-### Estimated cost of the project is ₹2500
+
 
 
 
