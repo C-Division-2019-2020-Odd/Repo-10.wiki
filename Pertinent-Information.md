@@ -65,4 +65,8 @@ A machine that converts DC electrical power into mechanical power is known as 
 
 The operation of this motor works on the PRINCIPLE that **unlike poles attract each other and like poles repel each other**. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
 
+                            Table 1 Information collected by various sources.
+| Sl.No. | Components or parts Used | Mechanism/Working Principle Identified | Links |                                                                                  
+--------------------------------------------------------------------------------------
+
 
