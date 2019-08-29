@@ -17,19 +17,19 @@ Capping machines differ in terms of applications and features. Some cappers are 
 In terms of features, cappers that are aseptic or sanitary are easy to clean and are designed to inhibit the growth or presence of pathogenic microorganisms. Capping equipment may be portable, made of stainless steel, designed for use in hazardous locations, or equipped with a feeder.
 
 **Some solutions for the above need**
-   
+
 1.SPINDLE CAPPER MACHINE
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
 
-2.Chuck Capper Machines
+## 2.Chuck Capper Machines
 
 APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap Sorter (sold separately) sorts the caps which are individually picked up by the mechanical swing arm and moved to the Chuck Head while containers are stabilized by the Pneumatic Bottle Gripping Assembly. After the Chuck Head applies appropriate torque to the cap, the container moves down APACKS Conveyor (sold separately). 
 
-3.Snap Capper Machine.
+## 3.Snap Capper Machine.
 
 .  The Snap Capper uses either a press on head or press belt to apply pressure to snap on type caps as they move through the capping equipment.  Automatic Snap Capping Machines will use a delivery system, such as an elevator and chute, to deliver the closures to the containers just prior to the sealing process.  Semi-automatic Snap Cappers will typically require the operator of the machine to place each cap on the container prior to applying the pressure necessary to complete the seal.  Snap Cappers work with a wide variety of snap on type caps, bottle types and bottle sizes.
 
-4.Wheel Plugger Capper Machine
+## 4.Wheel Plugger Capper Machine
 
 Plugging machines work by aligning the plugs with the opening in the container, then pressing them into place. The plugs themselves are held in a rotating wheel and as the wheel spins while the bottles pass through on a conveyer, the plugs are inserted into the container at a steady, consistent rate, so that your packaging line produces a high volume of product in a small amount of time. The vertical wheel placer is synchronized with a timing screw indexer, and is able to fit the plugs securely into the containers.
 
