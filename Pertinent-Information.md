@@ -104,7 +104,7 @@ Sensor is a transducer or electromechanical device that converts a mechanical ch
 
 
                       
-Table 1 Information collected by various sources.
+**Table 1 Information collected by various sources.**
 
 |Serial No.| Electronics| Mechanical|
 |----------|------------|-----------|
