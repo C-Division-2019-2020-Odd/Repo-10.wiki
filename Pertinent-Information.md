@@ -21,7 +21,12 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 1.SPINDLE CAPPER MACHINE
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
 
-**What is Mechatronics?**
+2.Chuck Capper Machines
+
+APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap Sorter (sold separately) sorts the caps which are individually picked up by the mechanical swing arm and moved to the Chuck Head while containers are stabilized by the Pneumatic Bottle Gripping Assembly. After the Chuck Head applies appropriate torque to the cap, the container moves down APACKS Conveyor (sold separately). 
+
+
+*What is Mechatronics?**
 
 
 In the early 1970s, Japanese industry coined the word 'Mechatronics' in relation to the development of the world's first industrial robots. Robotics has since come to be regarded as a generic term, and yet it forms only a subset of Mechatronics, which still lacks recognition in some quarters as an indigenous term in our technological vocabulary. 'Mechatronics ' is a natural choice for explaining a process that seeks, from the outset, to generate definitive engineering system solutions, which are inextricably bound by those integrating technologies associated with the inveterate mechanical, electronic and computer based disciplines.
