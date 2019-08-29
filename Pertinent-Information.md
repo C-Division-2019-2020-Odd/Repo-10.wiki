@@ -10,8 +10,7 @@
 
 **Capping machines** are used to secure caps onto bottles and drums. There are three basic types of equipment: manual, semi-automatic, and automatic. Manual capping machines aid in the setting or holding of products. Operators are responsible for most controls and activities. Semi-automatic capping machines allow a single operator to perform routine activities quickly and accurately. These cappers help with both placement and packaging. Automatic capping machines perform activities without operator intervention. In fully-automatic applications, operator involvement is limited to the replenishment of packaging components.
 
-![BOTTLE CAPPING]([! Bottle Capping](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJ8dLWnXO1QY%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DJ8dLWnXO1QY&docid=vWb8m2A-36n_aM&tbnid=rMilptxDOADsLM%3A&vet=1&source=sh%2Fx%2Fim))
-[BOTTLE CAPPING MACHINE](https://www.google.com/search?client=tablet-android-samsung&biw=600&bih=903&tbm=isch&q=images+related+to+bottle+capping&chips=q:images+related+to+bottle+capping,online_chips:pet+bottle,online_chips:capping+machines&sa=X&ved=0ahUKEwjJ6e7LqqjkAhXP6nMBHUF4CQIQ4lYIFCgE&biw=600&bih=903#&biw=600&bih=903)
+
 
 **Applications**
 
