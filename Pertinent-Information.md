@@ -1,4 +1,4 @@
-![](https://www.google.com/search?q=spindle+capper+machine&client=ms-android-xiaomi-rev1&biw=393&bih=760&tbm=isch&prmd=sivn&source=lnms&sa=X&ved=0ahUKEwjah_aylKjkAhWSiXAKHbgEARoQ_AUIEigC#imgrc=2exZi8rtK_FgeM)******Welcome to the Repo-10 wiki!!**
+**Welcome to the Repo-10 wiki!!**
 
 **ENGINEERING EXPLORATION**
 
