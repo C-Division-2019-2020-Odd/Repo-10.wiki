@@ -94,7 +94,7 @@ A gearbox uses mechanical advantage to increase output torque and reduce RPM. Th
 ### 2.Pulley-
 The working principle of the pulley is: When one end of the rope is pulled downwards, the load on the other end of the rope is pulled upward.
 
-## **Sensors**
+## **3.Sensors**
 Sensor is a transducer or electromechanical device that converts a mechanical change such as displacement into an electrical signal that can be monitored.
 
 
