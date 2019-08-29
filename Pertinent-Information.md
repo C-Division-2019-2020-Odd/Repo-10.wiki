@@ -1,4 +1,4 @@
-![Bottle Capping Machine](lnt&tbs=sur:fmc&sa=X&vehttps://www.google.come+capping/search?q=bottl+machine&tbm=isch&source=d=0ahUKEwjh8cf50ajkAhWr7nMBHYrBBhAQpwUIJA&biw=1536&bih=754&dpr=1.25#imgrc=myzhhIVJuWlHiM:)**Welcome to the Repo-10 wiki!!**
+**Welcome to the Repo-10 wiki!!**
 
 **ENGINEERING EXPLORATION**
 
