@@ -130,13 +130,6 @@ Sensor is a transducer or electromechanical device that converts a mechanical ch
 ### Estimated cost of the project is ₹2500
 
 
-**Table 2 Styling Guide.**
-
-|Serial No.|Styling Guide|Example|
-|----------|-------------|-------|
-
-
-
 ###  **-References:**
 
 http://www.cappingmachine.com
