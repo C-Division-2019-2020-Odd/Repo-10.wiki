@@ -144,6 +144,7 @@ https://www.kwt-auto.com/product-One-Head-Auto-Capping-Machine-KWT-150-180.html
 https://www.google.com/amp/s/whatis.techtarget.com/definition/mechatronics%3famp=1
 https://www.liquidpackagingsolution.com/news/capping-machine-components-capper-chutes
 https://www.epakmachinery.com/capper-parts/
+https://studyelectrical.com
 https://www.johnsonelectric.com/en/resources-for-engineers/gearmotors/principle-of-operation
 
 
