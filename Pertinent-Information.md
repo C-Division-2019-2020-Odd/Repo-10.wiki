@@ -88,7 +88,16 @@ The operation of this motor works on the PRINCIPLE that **unlike poles attract e
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button- and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.
 
                             Table 1 Information collected by various sources.
-| Sl.No. | Components or parts Used | Mechanism/Working Principle Identified | Links |                                                                                  
---------------------------------------------------------------------------------------
+|Serial No.| Electronics| Mechanical|
+|----------|------------|-----------|
+|1.|Lamps,Indicators,& Alarms|Belts|
+|2.|Power supplies|Chucks & Inserts|
+|3.|Terminal blocks, connectors,& Cord Grips |Chute Parts |
+|4.|Timers & Counters| Clutches|
+|5.|Brackets|Gear box, Motors,& Drives|  
+|6.|Sensors|Pulleys|
+|7. |Switches & pots|Shafts & Sprockets|                                                                       
+|8.|Aurdino,HMI's, & Controllers | Guarding Clamps & Hardware|
+
 
 
