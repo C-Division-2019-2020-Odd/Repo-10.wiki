@@ -145,6 +145,7 @@ https://www.google.com/amp/s/whatis.techtarget.com/definition/mechatronics%3famp
 https://www.liquidpackagingsolution.com/news/capping-machine-components-capper-chutes
 https://www.epakmachinery.com/capper-parts/
 https://studyelectrical.com
+https://learn.adafruit.com/all-about-stepper-motors
 https://www.johnsonelectric.com/en/resources-for-engineers/gearmotors/principle-of-operation
 
 
