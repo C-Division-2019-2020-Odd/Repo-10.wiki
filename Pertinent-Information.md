@@ -25,6 +25,10 @@ The spindle capper is probably the most popular automatic capping machine for sc
 
 APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap Sorter (sold separately) sorts the caps which are individually picked up by the mechanical swing arm and moved to the Chuck Head while containers are stabilized by the Pneumatic Bottle Gripping Assembly. After the Chuck Head applies appropriate torque to the cap, the container moves down APACKS Conveyor (sold separately). 
 
+3.Snap Capper Machine.
+
+.  The Snap Capper uses either a press on head or press belt to apply pressure to snap on type caps as they move through the capping equipment.  Automatic Snap Capping Machines will use a delivery system, such as an elevator and chute, to deliver the closures to the containers just prior to the sealing process.  Semi-automatic Snap Cappers will typically require the operator of the machine to place each cap on the container prior to applying the pressure necessary to complete the seal.  Snap Cappers work with a wide variety of snap on type caps, bottle types and bottle sizes.
+
 
 **What is Mechatronics?**
 
