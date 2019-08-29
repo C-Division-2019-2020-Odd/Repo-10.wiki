@@ -3,7 +3,8 @@
 **ENGINEERING EXPLORATION**
 
  **NEED STATEMENT:**AUTOMATIC BOTTLE CAPPING MACHINE****
-Beverage and water containers are used in various sizes and shapes worldwide and accordingly there is great diversity in container closures.So it becomes a mandatory thing to have a machine to cap those bottles.We are supposed to design a bottle capping machine as asked by our client.
+
+*Beverage* and *water containers* are used in various sizes and shapes worldwide and accordingly there is great diversity in container closures.So it becomes a mandatory thing to have a machine to cap those bottles.We are supposed to design a bottle capping machine as asked by our client.
 
 **WHAT IS BOTTLE CAPPING MACHINE?**
 
