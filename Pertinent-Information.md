@@ -92,8 +92,17 @@ Arduino is an open-source electronics platform based on easy-to-use hardware and
 A gearbox uses mechanical advantage to increase output torque and reduce RPM. The motor's shaft is feed into the gearbox and through a series of internal gearing provides the torque and speed conversion. Our gearboxes are available in a variety of sizes and gear ratios to meet a wide range of torque requirements.
 
 ### 2.Pulley-
-The working principle of the pulley is: When one end of the rope is pulled downwards, the load on the other end of the rope is pulled upward.  
-                           
+The working principle of the pulley is: When one end of the rope is pulled downwards, the load on the other end of the rope is pulled upward.
+
+## **Sensors**
+Sensor is a transducer or electromechanical device that converts a mechanical change such as displacement into an electrical signal that can be monitored.
+
+
+
+
+
+
+                      
 Table 1 Information collected by various sources.
 
 |Serial No.| Electronics| Mechanical|
