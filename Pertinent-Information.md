@@ -68,13 +68,13 @@ The operation of this motor works on the PRINCIPLE that **unlike poles attract e
 
 **Websites referred for DIYs**
 
-* 1. INSTRUCTABLES.com
-* 1. DOITYOURSELF.COM
-* 1. GREENUPGRADER.com
-* 1. DIYNETWORK.com
-* 1. CRAFTSTER.com
-* 1. EHOW.COM
-* 1. THESPRUCE.com
+* -. INSTRUCTABLES.com
+* -. DOITYOURSELF.COM
+* -. GREENUPGRADER.com
+* -. DIYNETWORK.com
+* -. CRAFTSTER.com
+* -. EHOW.COM
+* -. THESPRUCE.com
 
                             Table 1 Information collected by various sources.
 | Sl.No. | Components or parts Used | Mechanism/Working Principle Identified | Links |                                                                                  
