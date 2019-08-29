@@ -87,6 +87,12 @@ The operation of this motor works on the PRINCIPLE that **unlike poles attract e
 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button- and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.
 
+## **Some Other Components and Their Principles**
+### 1.Gearbox-
+A gearbox uses mechanical advantage to increase output torque and reduce RPM. The motor's shaft is feed into the gearbox and through a series of internal gearing provides the torque and speed conversion. Our gearboxes are available in a variety of sizes and gear ratios to meet a wide range of torque requirements.
+
+### 2.Pulley-
+The working principle of the pulley is: When one end of the rope is pulled downwards, the load on the other end of the rope is pulled upward. Therefore, the direction of force is changed from downwards to upwards!
                             Table 1 Information collected by various sources.
 |Serial No.| Electronics| Mechanical|
 |----------|------------|-----------|
