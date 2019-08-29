@@ -93,7 +93,8 @@ A gearbox uses mechanical advantage to increase output torque and reduce RPM. Th
 
 ### 2.Pulley-
 The working principle of the pulley is: When one end of the rope is pulled downwards, the load on the other end of the rope is pulled upward. Therefore, the direction of 
-                            Table 1 Information collected by various sources.
+                           
+ Table 1 Information collected by various sources.
 |Serial No.| Electronics| Mechanical|
 |----------|------------|-----------|
 |1.|Lamps,Indicators,& Alarms|Belts|
