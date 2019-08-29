@@ -1,4 +1,4 @@
-**Welcome to the Repo-10 wiki!!**
+![Bottle Capping Machine](lnt&tbs=sur:fmc&sa=X&vehttps://www.google.come+capping/search?q=bottl+machine&tbm=isch&source=d=0ahUKEwjh8cf50ajkAhWr7nMBHYrBBhAQpwUIJA&biw=1536&bih=754&dpr=1.25#imgrc=myzhhIVJuWlHiM:)**Welcome to the Repo-10 wiki!!**
 
 **ENGINEERING EXPLORATION**
 
@@ -94,7 +94,7 @@ A gearbox uses mechanical advantage to increase output torque and reduce RPM. Th
 ### 2.Pulley-
 The working principle of the pulley is: When one end of the rope is pulled downwards, the load on the other end of the rope is pulled upward.  
                            
-**Table 1 Information collected by various sources.**
+Table 1 Information collected by various sources.
 
 |Serial No.| Electronics| Mechanical|
 |----------|------------|-----------|
