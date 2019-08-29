@@ -117,5 +117,7 @@ Sensor is a transducer or electromechanical device that converts a mechanical ch
 |7. |Switches & pots|Shafts & Sprockets|                                                                       
 |8.|Aurdino,HMI's, & Controllers | Guarding Clamps & Hardware|
 
+**Table 2 Styling Guide.**
+
 
 
