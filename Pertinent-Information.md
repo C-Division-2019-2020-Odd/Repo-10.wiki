@@ -53,6 +53,23 @@ _ **What is Mechatronics?**_
 In the early 1970s, Japanese industry coined the word 'Mechatronics' in relation to the development of the world's first industrial robots. Robotics has since come to be regarded as a generic term, and yet it forms only a subset of Mechatronics, which still lacks recognition in some quarters as an indigenous term in our technological vocabulary. 'Mechatronics ' is a natural choice for explaining a process that seeks, from the outset, to generate definitive engineering system solutions, which are inextricably bound by those integrating technologies associated with the inveterate mechanical, electronic and computer based disciplines.
 Mechatronics is a branch of engineering that focuses on designing, manufacturing and maintaining products that have both mechanical and electronic components. The term was coined in 1969 by engineer Tetsuro Mori to describe the synergy that exists between electrical control systems and the mechanical machines they regulate. Since then, the meaning of the term has broadened to include the integration of multiple other disciplines, including computer engineering, systems engineering and programming.
 
+
+
+
+**Websites referred for DIYs**
+
+* -. INSTRUCTABLES.com
+* -. DOITYOURSELF.COM
+* -. GREENUPGRADER.com
+* -. DIYNETWORK.com
+* -. CRAFTSTER.com
+* -. EHOW.COM
+* -. THESPRUCE.com
+
+**SOME MAJOR COMPONENTS OF OUR PROJECT AND THEIR PRINCIPLES**
+
+They are as follows.
+
 **DC motor and it's principle**
 
 
@@ -65,16 +82,6 @@ A machine that converts DC electrical power into mechanical power is known as 
 **STEPPER MOTORS** are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time.
 
 The operation of this motor works on the PRINCIPLE that **unlike poles attract each other and like poles repel each other**. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes the North and South poles.
-
-**Websites referred for DIYs**
-
-* -. INSTRUCTABLES.com
-* -. DOITYOURSELF.COM
-* -. GREENUPGRADER.com
-* -. DIYNETWORK.com
-* -. CRAFTSTER.com
-* -. EHOW.COM
-* -. THESPRUCE.com
 
                             Table 1 Information collected by various sources.
 | Sl.No. | Components or parts Used | Mechanism/Working Principle Identified | Links |                                                                                  
