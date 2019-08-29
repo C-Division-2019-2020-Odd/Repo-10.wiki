@@ -29,6 +29,14 @@ APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap 
 
 .  The Snap Capper uses either a press on head or press belt to apply pressure to snap on type caps as they move through the capping equipment.  Automatic Snap Capping Machines will use a delivery system, such as an elevator and chute, to deliver the closures to the containers just prior to the sealing process.  Semi-automatic Snap Cappers will typically require the operator of the machine to place each cap on the container prior to applying the pressure necessary to complete the seal.  Snap Cappers work with a wide variety of snap on type caps, bottle types and bottle sizes.
 
+4.Wheel Plugger Capper Machine
+
+Plugging machines work by aligning the plugs with the opening in the container, then pressing them into place. The plugs themselves are held in a rotating wheel and as the wheel spins while the bottles pass through on a conveyer, the plugs are inserted into the container at a steady, consistent rate, so that your packaging line produces a high volume of product in a small amount of time. The vertical wheel placer is synchronized with a timing screw indexer, and is able to fit the plugs securely into the containers.
+
+
+
+
+
 
 **What is Mechatronics?**
 
