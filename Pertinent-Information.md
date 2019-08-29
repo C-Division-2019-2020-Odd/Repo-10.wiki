@@ -34,6 +34,9 @@ APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap 
 
 Plugging machines work by aligning the plugs with the opening in the container, then pressing them into place. The plugs themselves are held in a rotating wheel and as the wheel spins while the bottles pass through on a conveyer, the plugs are inserted into the container at a steady, consistent rate, so that your packaging line produces a high volume of product in a small amount of time. The vertical wheel placer is synchronized with a timing screw indexer, and is able to fit the plugs securely into the containers.
 
+## 5.Crown Corking Machine
+It is a sort of hand press in which a small cavity with magnet is made on the chuck to hold Crown Cork. The bottle is placed on a specially built plateform, so that Crown Cork head when pressed, automatically comes in the Centre of Bottle. Bottle after filling the Content is placed on the plateform and one Crown Cork is Placed on the head, by simple hand pressure the Crown Cork is pressed on the Bottle and secured on the bottle making it leak proof. It gives a prefect sealing and bottles can be preserved for long with this method of Sealing.
+
 
 
 
