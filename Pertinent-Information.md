@@ -26,6 +26,7 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
 ![](https://www.google.com/search?q=spindle+capper+machine&client=ms-android-xiaomi-rev1&biw=393&bih=760&tbm=isch&prmd=sivn&source=lnms&sa=X&ved=0ahUKEwjah_aylKjkAhWSiXAKHbgEARoQ_AUIEigC#imgrc=2exZi8rtK_FgeM)
 
+
 ## 2.Chuck Capper Machines
 
 APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap Sorter (sold separately) sorts the caps which are individually picked up by the mechanical swing arm and moved to the Chuck Head while containers are stabilized by the Pneumatic Bottle Gripping Assembly. After the Chuck Head applies appropriate torque to the cap, the container moves down APACKS Conveyor (sold separately). 
