@@ -26,7 +26,7 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 
 ## 1.SPINDLE CAPPER MACHINE
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
-![ download.jpeg]( download.jpeg)
+
 
 
 ## 2.Chuck Capper Machines
@@ -36,8 +36,6 @@ APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap 
 ## 3.Snap Capper Machine.
 
 .  The Snap Capper uses either a press on head or press belt to apply pressure to snap on type caps as they move through the capping equipment.  Automatic Snap Capping Machines will use a delivery system, such as an elevator and chute, to deliver the closures to the containers just prior to the sealing process.  Semi-automatic Snap Cappers will typically require the operator of the machine to place each cap on the container prior to applying the pressure necessary to complete the seal.  Snap Cappers work with a wide variety of snap on type caps, bottle types and bottle sizes.
-![storage/emulated/0/Download/images (4).jpeg](https://www.google.com/search?q=snap+capper+machine+working&client=ms-android-xiaomi-rev1&tbm=isch&prmd=visn&source=lnms&sa=X&ved=0ahUKEwjgsZqp16jkAhWZ8HMBHaXQADcQ_AUIFCgC&biw=393&bih=760&dpr=2.75#imgrc=8orQn0GiTUUv8M)
-
 
 
 
