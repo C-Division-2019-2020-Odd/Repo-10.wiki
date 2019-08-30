@@ -49,6 +49,7 @@ APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap 
 ## 4.Wheel Plugger Capper Machine
 
 Plugging machines work by aligning the plugs with the opening in the container, then pressing them into place. The plugs themselves are held in a rotating wheel and as the wheel spins while the bottles pass through on a conveyer, the plugs are inserted into the container at a steady, consistent rate, so that your packaging line produces a high volume of product in a small amount of time. The vertical wheel placer is synchronized with a timing screw indexer, and is able to fit the plugs securely into the containers.
+![Wheel Plugger Capper Machine](https://github.com/C-Division-2019-2020-Odd/Repo-10/blob/master/wheel%20plugger%20capper%20machine.jpg?raw=true)
 
 
 ## 5.Crown Corking Machine
