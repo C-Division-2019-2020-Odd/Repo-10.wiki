@@ -32,7 +32,7 @@ The spindle capper is probably the most popular automatic capping machine for sc
 
 ## 2.Chuck Capper Machines
 
-APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap Sorter (sold separately) sorts the caps which are individually picked up by the mechanical swing arm and moved to the Chuck Head while containers are stabilized by the Pneumatic Bottle Gripping Assembly. After the Chuck Head applies appropriate torque to the cap, the container moves down APACKS Conveyor (sold separately).
+APACKS’ Automatic Chuck Capper places and torques caps automatically. The Cap Sorter (sold separately) sorts the caps which are individually picked up by the mechanical swing arm and moved to the Chuck Head while containers are stabilized by the Pneumatic Bottle Gripping Assembly. After the Chuck Head applies appropriate torque to the cap, the container moves down APACKS Conveyor.
 ![Chuck capper machine](https://github.com/C-Division-2019-2020-Odd/Repo-10/blob/master/chuck%20capper%20machine.jpg?raw=true) 
 
 ## 3.Snap Capper Machine.
