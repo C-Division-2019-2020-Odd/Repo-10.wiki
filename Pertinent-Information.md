@@ -26,7 +26,7 @@ In terms of features, cappers that are aseptic or sanitary are easy to clean and
 
 ## 1.SPINDLE CAPPER MACHINE
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
-![](download.jpeg)
+![ download.jpeg]( download.jpeg)
 
 
 ## 2.Chuck Capper Machines
