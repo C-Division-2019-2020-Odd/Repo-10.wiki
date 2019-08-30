@@ -89,6 +89,7 @@ They are as follows.
 
 A machine that converts DC electrical power into mechanical power is known as a **Direct Current** motor.DC motor working is based on the principle that when a current carrying conductor is placed in a magnetic field, the conductor experiences a mechanical force.
  It works on the principle of **Lorentz Law**, which states that **“the current carrying conductor placed in a magnetic and electric field experience a force”**.  And that force is called the Lorentz force. The Flemming left-hand rule gives the direction of the force.
+
 ![DC motor ](https://github.com/C-Division-2019-2020-Odd/Repo-10/blob/master/dc%20motor.png?raw=true)
 
 **Stepper motor and it's principle**
