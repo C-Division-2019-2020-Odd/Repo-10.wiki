@@ -54,6 +54,7 @@ Plugging machines work by aligning the plugs with the opening in the container, 
 
 ## 5.Crown Corking Machine
 It is a sort of hand press in which a small cavity with magnet is made on the chuck to hold Crown Cork. The bottle is placed on a specially built plateform, so that Crown Cork head when pressed, automatically comes in the Centre of Bottle. Bottle after filling the Content is placed on the plateform and one Crown Cork is Placed on the head, by simple hand pressure the Crown Cork is pressed on the Bottle and secured on the bottle making it leak proof. It gives a prefect sealing and bottles can be preserved for long with this method of Sealing.
+![Crown Cork Capper Machine](https://github.com/C-Division-2019-2020-Odd/Repo-10/blob/master/Crown%20Cork%20Capper%20machine.jpg?raw=true)
 
 
 
