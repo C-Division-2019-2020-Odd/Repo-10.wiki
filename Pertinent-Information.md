@@ -131,8 +131,8 @@ Sensor is a transducer or electromechanical device that converts a mechanical ch
 |4.|Timers & Counters| Clutches|
 |5.|Brackets|Gear box, Motors,& Drives|  
 |6.|Sensors|Pulleys|
-|7. |Switches & pots|Shafts & Sprockets|                                                                       
-|8.|Aurdino,HMI's, & Controllers | Guarding Clamps & Hardware|
+|7. |Switches|Shafts & Sprockets|                                                                       
+|8.|Aurdino Mega | Guarding Clamps & Hardware|
 
 ### Estimated cost of the project is ₹2500
 
