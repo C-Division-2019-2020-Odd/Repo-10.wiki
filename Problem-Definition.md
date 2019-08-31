@@ -40,5 +40,6 @@ The given Need Statement is Automatic Bottle Capping Machine.The constraints men
 
 
 **3.Functions**
+
 *It should hold the bottle.
-*
+*It should sense the bottle.
