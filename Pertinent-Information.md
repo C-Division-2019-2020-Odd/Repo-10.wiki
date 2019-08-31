@@ -103,6 +103,9 @@ The operation of this motor works on the PRINCIPLE that **unlike poles attract e
 |BASIS|STEPPER MOTOR|DC MOTOR|
 |-----|-------------|--------|
 |NATURE OF LOOP|STEPPER MOTORS OPERATES IN OPEN LOOP|DC MOTOR OPERATES IN CLOSED LOOP|
+|CONTROLLING|EASILY CONTROLLED BY MICROPROCESSORS|DC MOTOR CONTROLIS NOT EASY|
+|BRUSHES|THEY ARE BRUSHLESS MOTORS|THEY CONTAIN BRUSH|
+
 ## **Arduino Kit**
 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button- and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.
