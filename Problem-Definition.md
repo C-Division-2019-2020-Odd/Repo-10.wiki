@@ -17,4 +17,4 @@
 * The machine should be table mounted.
 * It should cap two bottles per minute.
 * It should be stable.
-
+* it should cap PET bottles only.
