@@ -3,6 +3,7 @@
 A Home foods outlet prepares soft drinks and stores them in plastic bottles.Because of increasing demand , the owner wishes to go for automatic capping.
 
 
+**1.Objectives**
 
 
 
@@ -10,8 +11,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 
 
 
-
-## **1.Constraints**
+## **2.Constraints**
 * The size of the machine should be 1.5ft x 1.5ft x 1.5ft
 * The budget of the project is Rs 2500.
 * The machine should be table mounted.
@@ -20,18 +20,8 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 * It should cap PET bottles only.
 * It should be easy to use.
 
-**1.1**
+**2.1**
 The given Need Statement is Automatic Bottle Capping Machine.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be stable and user friendly.
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -46,3 +36,9 @@ The given Need Statement is Automatic Bottle Capping Machine.The constraints men
 * It should start capping bottle after sensing.
 * It should stop capping after certain degree of rotation of the motor.
 * It should adjust for capping next bottle.
+
+
+
+
+
+
