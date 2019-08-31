@@ -71,13 +71,13 @@ Mechatronics is a branch of engineering that focuses on designing, manufacturing
 
 **Websites referred for DIYs**
 
-* -. INSTRUCTABLES.com
-* -. DOITYOURSELF.COM
-* -. GREENUPGRADER.com
-* -. DIYNETWORK.com
-* -. CRAFTSTER.com
-* -. EHOW.COM
-* -. THESPRUCE.com
+* - INSTRUCTABLES.com
+* - DOITYOURSELF.COM
+* - GREENUPGRADER.com
+* - DIYNETWORK.com
+* - CRAFTSTER.com
+* - EHOW.COM
+* - THESPRUCE.com
 
 
 **SOME MAJOR COMPONENTS OF OUR PROJECT AND THEIR PRINCIPLES**
