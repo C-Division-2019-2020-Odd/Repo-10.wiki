@@ -28,7 +28,8 @@ at the same time. The machine shoild be user friendly and last for long.
 * It should be easy to use.
 
 **2.1**
-The given Need Statement is Automatic Bottle Capping Machine.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be stable and user friendly.
+Design a bottle capping machine at a low cost which should be efficient
+at the same time. The machine shoild be user friendly and last for long.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be stable and user friendly.
 
 
 
@@ -44,6 +45,9 @@ The given Need Statement is Automatic Bottle Capping Machine.The constraints men
 * It should stop capping after certain degree of rotation of the motor.
 * It should adjust for capping next bottle.
 
+**3.1**
+Design a bottle capping machine at a low cost which should be efficient
+at the same time. The machine shoild be user friendly and last for long.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be stable and user friendly.The machine should hold the bottle and sense it.After sensing it should start capping.After certain amount of rotation the motor the motor,it should stop.Then it should get in the position to cap next bottle.
 
 
 
