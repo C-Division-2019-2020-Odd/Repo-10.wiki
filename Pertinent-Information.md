@@ -20,7 +20,7 @@ Capping machines differ in terms of applications and features. Some cappers are 
 
 In terms of features, cappers that are aseptic or sanitary are easy to clean and are designed to inhibit the growth or presence of pathogenic microorganisms. Capping equipment may be portable, made of stainless steel, designed for use in hazardous locations, or equipped with a feeder.
 
-## **SOME SOLUTIONS FOR THE ABOVE NEED STATEMENT**
+## **SOME EXISTING SOLUTIONS FOR THE ABOVE NEED STATEMENT**
 
 ## 1.SPINDLE CAPPER MACHINE
 The spindle capper is probably the most popular automatic capping machine for screw type caps.  This capper receives bottles with caps already set in place and then automatically tightens the caps using several sets of matched spinning disks, or spindle wheels.  The capping process will run continuously without bottles stopping for indexing, cap placement or any other reason.
