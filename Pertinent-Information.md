@@ -133,12 +133,12 @@ Sensor is a transducer or electromechanical device that converts a mechanical ch
 
 |Serial No.| Electronics| Mechanical|
 |----------|------------|-----------|
-|1.|Lamps,Indicators,& Alarms|Belts|
+|1.|Indicators & Alarms|Belts|
 |2.|Power supplies|Chucks & Inserts|
-|3.|Terminal blocks, connectors,& Cord Grips |Chute Parts |
+|3.|Cord Grips |Chute Parts |
 |4.|Timers & Counters| Clutches|
-|5.|Brackets|Gear box, Motors,& Drives|  
-|6.|Sensors|Pulleys|
+|5.|Brackets|Gear box,& Motors|  
+|6.|IR Sensors|Pulleys|
 |7. |Switches|Shafts & Sprockets|                                                                       
 |8.|Aurdino Mega | Guarding Clamps & Hardware|
 
