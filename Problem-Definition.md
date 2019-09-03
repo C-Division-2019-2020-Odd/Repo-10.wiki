@@ -24,7 +24,7 @@ at the same time. The machine shoild be user friendly and last for long.
 * It should cap two bottles per minute.
 * It should be stable.
 * It should cap PET bottles only.
-* It should be easy to use.
+* It should be easy to use
 
 **2.1**
 Design a bottle capping machine at a low cost which should be efficient
