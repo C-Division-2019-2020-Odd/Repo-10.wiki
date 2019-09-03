@@ -5,12 +5,12 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 
 |Questions|Answer|Objectives|Function|Constraints|
 |---------|------|----------|--------|-----------|
-|1.Cost of the project|Approx.2500/-|||
-|2.No. of bottles to be capped in a minute?|2/minute|||
-|3.Size of the machine?|1.5ft*1.5ft*1.5ft||||
-|4.What kind of bottles to be capped?|PET bottle|||
-|5.Portable/ Table mounted?|Table mounted(fixed)||
-|6.Mode of Operation|Automatic||
+|1.Cost of the project|Approx.2500/-|-|-|Yes|
+|2.No. of bottles to be capped in a minute?|2/minute|-|-|Yes|
+|3.Size of the machine?|1.5ft*1.5ft*1.5ft|-|-|Yes|
+|4.What kind of bottles to be capped?|PET bottle||||
+|5.Portable/ Table mounted?|Table mounted(fixed)|Yes|-|-|
+|6.Mode of Operation|Automatic|Yes|-|-|
 
 
 ## **1.Objectives**
