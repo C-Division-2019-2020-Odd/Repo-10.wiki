@@ -8,7 +8,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |1.Cost of the project|Approx.2500/-|-|-|Yes|
 |2.No. of bottles to be capped in a minute?|2/minute|-|-|Yes|
 |3.Size of the machine?|1.5ft*1.5ft*1.5ft|-|-|Yes|
-|4.What kind of bottles to be capped?|PET bottle||||
+|4.What kind of bottles to be capped?|PET bottle|-|-|Yes|
 |5.Portable/ Table mounted?|Table mounted(fixed)|Yes|-|-|
 |6.Mode of Operation|Automatic|Yes|-|-|
 
@@ -18,7 +18,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 * Design a low cost bottle capping machine
 * It should be automatic.
 * Machine should be durable.
-* To design a long lasting machine.
+* 
 
 **1.1**
 We are supposed to design a bottle capping machine at a low cost which should be efficient
@@ -28,10 +28,9 @@ at the same time. The machine shoild be user friendly and last for long.
 ## **2.Constraints**
 * The size of the machine should be 1.5ft x 1.5ft x 1.5ft
 * The machine should be table mounted.
-* It should cap two bottles per minute.
-* It should be stable.
+* It should cap two bottles per minute. 
 * It should cap PET bottles only.
-* It should be easy to use
+*
 
 **2.1**
 Design a bottle capping machine at a low cost which should be efficient
