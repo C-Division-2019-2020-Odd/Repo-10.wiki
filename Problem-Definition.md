@@ -39,6 +39,8 @@ at the same time. The machine shoild be user friendly and last for long.
 * The machine should be table mounted.
 * It should cap two bottles per minute. 
 * It should cap PET bottles only.
+* Size of the bottle cap should be 29mm.
+* Volume of the PET BOTTLE must be 1Litre.
 
 
 
