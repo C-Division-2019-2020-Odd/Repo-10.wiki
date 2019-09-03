@@ -12,7 +12,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |5.Portable/ Table mounted?|Table mounted(fixed)|Yes|-|-|
 |6.Mode of Operation|Automatic|Yes|-|-|
 |7.Where to use,Commercial/Personal use?|Commercial|Yes|-|-|
-|8.How strong you want the machine to be?|yes|-|-|
+|8.How strong you want the machine to be?|Durablr|yes|-|-|
 
 
 ## **1.Objectives**
