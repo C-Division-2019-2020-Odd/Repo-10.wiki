@@ -20,7 +20,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
  *   Design a low cost bottle capping machine
 *    It should be automatic.
 *    Machine should be durable.
-*   It should be used for commercial purpose.
+*   Machine is designed for Commercial purpose.
 
 |OBJECTIVES|DURABILITY|COST|AUTOMATIC|
 |----------|----------|----|---------|
