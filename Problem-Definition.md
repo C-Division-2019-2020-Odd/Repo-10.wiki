@@ -31,7 +31,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 
 **1.1**
 We are supposed to design a bottle capping machine at a low cost which should be efficient
-at the same time. The machine shoild be user friendly and last for long.
+at the same time. The machine should be user friendly and last for long.
 
 
 ## **2.Constraints**
