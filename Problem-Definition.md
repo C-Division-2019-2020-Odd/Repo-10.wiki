@@ -3,6 +3,12 @@
 A Home foods outlet prepares soft drinks and stores them in plastic bottles.Because of increasing demand , the owner wishes to go for automatic capping.
 
 
+|Questions|Answer|Objectives|Function|Constraints|
+|---------|------|----------|--------|-----------|
+
+
+
+
 ## **1.Objectives**
 
 * Design a low cost bottle capping machine
@@ -13,9 +19,6 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 **1.1**
 We are supposed to design a bottle capping machine at a low cost which should be efficient
 at the same time. The machine shoild be user friendly and last for long.
-
-
-
 
 
 ## **2.Constraints**
@@ -47,6 +50,8 @@ at the same time. The machine shoild be user friendly and last for long.The cons
 **3.1**
 Design a bottle capping machine at a low cost which should be efficient
 at the same time. The machine shoild be user friendly and last for long.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be stable and user friendly.The machine should hold the bottle and sense it.After sensing it should start capping.After certain amount of rotation the motor the motor,it should stop.Then it should get in the position to cap next bottle.
+
+
 
 
 
