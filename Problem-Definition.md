@@ -25,7 +25,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |OBJECTIVES|DURABILITY|COST|AUTOMATIC|
 |----------|----------|----|---------|
 |DURABILITY|****|1|0|
-|COST|1|****|1|
+|COST|0|****|1|
 |AUTOMATIC|1|0|****|
 
 
