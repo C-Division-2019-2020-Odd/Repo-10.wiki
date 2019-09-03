@@ -39,7 +39,7 @@ at the same time. The machine shoild be user friendly and last for long.
 * The machine should be table mounted.
 * It should cap two bottles per minute. 
 * It should cap PET bottles only.
-*
+
 
 
 **2.1**
