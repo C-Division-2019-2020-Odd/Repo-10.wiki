@@ -11,9 +11,8 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |4.What kind of bottles to be capped?|PET bottle|-|-|Yes|
 |5.Portable/ Table mounted?|Table mounted(fixed)|-|-|yes|
 |6.Mode of Operation|Automatic|Yes|-|-|
-|7.Where to use,Commercial/Personal use?|Commercial|Yes|-|-|
-|8.How strong you want the machine to be?|Durable|yes|-|-|
-|9.Do you want the machine to be hygienic?|yes|Yes|-|-|
+|7.How strong you want the machine to be?|Durable|yes|-|-|
+|8..Do you want the machine to be hygienic?|yes|Yes|-|-|
 
 
 
