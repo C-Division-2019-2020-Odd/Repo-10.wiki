@@ -39,7 +39,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 * 4.Hygienic
 
 **1.1**
-We are supposed to design a bottle capping machine at a low cost which should be efficient
+ Design a bottle capping machine at a low cost which should be efficient
 at the same time. The machine should be user friendly and last for long.
 
 
