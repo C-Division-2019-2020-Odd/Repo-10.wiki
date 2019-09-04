@@ -9,7 +9,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |2.No. of bottles to be capped in a minute?|2/minute|-|-|Yes|
 |3.Size of the machine?|1.5ft*1.5ft*1.5ft|-|-|Yes|
 |4.What kind of bottles to be capped?|PET bottle|-|-|Yes|
-|5.Portable/ Table mounted?|Table mounted(fixed)|Yes|-|-|
+|5.Portable/ Table mounted?|Table mounted(fixed)|-|-|yes|
 |6.Mode of Operation|Automatic|Yes|-|-|
 |7.Where to use,Commercial/Personal use?|Commercial|Yes|-|-|
 |8.How strong you want the machine to be?|Durable|yes|-|-|
@@ -29,7 +29,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |DURABILITY|****|1|0|
 |LOW COST|0|****|1|
 |AUTOMATIC|1|0|****|
-
+|HYGIENIC|0|0|0|****|
 
 **1.1**
 We are supposed to design a bottle capping machine at a low cost which should be efficient
