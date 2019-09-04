@@ -26,9 +26,9 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |OBJECTIVES|DURABILITY|LOW COST|AUTOMATIC|HYGIENIC|
 |----------|----------|----|---------|------|
 |DURABILITY|****|1|0|
-|LOW COST|0|****|1|
-|AUTOMATIC|1|0|****|
-|HYGIENIC|0|0|0|****|
+|LOW COST|0|****|1|1|
+|AUTOMATIC|1|0|****|1|
+|HYGIENIC|0|0|0|****|1|
 
 **1.1**
 We are supposed to design a bottle capping machine at a low cost which should be efficient
