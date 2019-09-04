@@ -24,10 +24,10 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 *    Machine should be durable.
 *   Machine is designed for Commercial purpose.
 
-|OBJECTIVES|DURABILITY|COST|AUTOMATIC|
-|----------|----------|----|---------|
+|OBJECTIVES|DURABILITY|LOW COST|AUTOMATIC|HYGIENIC|
+|----------|----------|----|---------|------|
 |DURABILITY|****|1|0|
-|COST|0|****|1|
+|LOW COST|0|****|1|
 |AUTOMATIC|1|0|****|
 
 
