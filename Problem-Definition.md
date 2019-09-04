@@ -14,6 +14,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 |7.How strong you want the machine to be?|Durable|yes|-|-|
 |8.Do you want the machine to be hygienic?|yes|Yes|-|-|
 |9.How do you want the machine to work?|It should sense the bottle and start capping|-|yes|-|
+|10.Who will hold the bottle?machine or yourself?|The machine should hold the bottle,I will only place the bottle.|-|yes|-|
 
 
 ## **1.Objectives**
