@@ -55,8 +55,8 @@ at the same time. The machine should be made at low cost and should be hygienic.
 
 
 **2.1**
-Design a bottle capping machine at a low cost which should be efficient
-at the same time. The machine shoild be user friendly and last for long.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be stable and user friendly.
+Design a bottle capping machine at a low cost which should be Automatic and durable
+at the same time. The machine should be made at low cost and should be hygienic.The constraints mentioned  are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be able to cap bottle of volume 1litre and cap size 29mm.
 
 
 
