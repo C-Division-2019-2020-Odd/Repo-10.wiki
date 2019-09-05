@@ -69,7 +69,7 @@ at the same time. The machine should be hygienic.The constraints mentioned  are 
 
 *  It should hold the bottle.
 *  It should sense the bottle.
-* It should get alert after sensing the bottle.  
+* It should alert after sensing the bottle.  
 * It should start capping bottle after sensing.
 
 *  It should stop capping after certain degree of rotation of the motor.
