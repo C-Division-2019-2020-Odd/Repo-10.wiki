@@ -67,12 +67,13 @@ at the same time. The machine should be hygienic.The constraints mentioned  are 
 
 ## **3.Functions**
 
-* It should hold the bottle.
-* It should sense the bottle.
-* It should start capping bottle after sensing.
-*It should get alert after sensing the bottle.
-* It should stop capping after certain degree of rotation of the motor.
-* It should adjust for capping next bottle.
+*  It should hold the bottle.
+*  It should sense the bottle.
+* It should get alert after sensing the bottle.  
+*It should start capping bottle after sensing.
+
+*  It should stop capping after certain degree of rotation of the motor.
+*  It should adjust for capping next bottle.
 
 **3.1**
 Design a bottle capping machine at a low cost which should be Automatic and durable at the same time. The machine should be hygienic.The constraints mentioned are that the size of the machine should be 1.5ft (height)×1.5ft (width)×1.5ft (breadth).The machine should be table mounted and should cap two bottles per minute.It should cap only PET BOTTLES. The machine should be able to cap bottle of volume 1litre and cap size 29mm..The machine should hold the bottle and sense it.After sensing it should start capping.After certain amount of rotation the motor the motor,it should stop.Then it should get in the position to cap next bottle.
