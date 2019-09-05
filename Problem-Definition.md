@@ -42,7 +42,7 @@ A Home foods outlet prepares soft drinks and stores them in plastic bottles.Beca
 
 **1.1**
  Design a bottle capping machine at a low cost which should be Automatic and durable
-at the same time. The machine should be made at low cost and should be hygienic.
+at the same time. The machine should be hygienic.
 
 
 ## **2.Constraints**
@@ -70,6 +70,7 @@ at the same time. The machine should be made at low cost and should be hygienic.
 * It should hold the bottle.
 * It should sense the bottle.
 * It should start capping bottle after sensing.
+*It should get alert after sensing the bottle.
 * It should stop capping after certain degree of rotation of the motor.
 * It should adjust for capping next bottle.
 
