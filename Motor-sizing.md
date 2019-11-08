@@ -34,8 +34,7 @@ In our case FOS = 1.5`
 |--|--|--|--|
 |1||||
 |2||||
-|3||||
-|4||||
+
 
 Selected motors with their RPM,voltage requirement and current consumption:
 
