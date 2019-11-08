@@ -32,8 +32,8 @@ In our case FOS = 1.5`
 
 |Sl.no|Number of motors used|Placement of motors|Type of motor required|
 |--|--|--|--|
-|1||||
-|2||||
+|1|1|Capper|DC motor|
+|2|1|Cap pusher|DC motor|
 
 
 Selected motors with their RPM,voltage requirement and current consumption:
