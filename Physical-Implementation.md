@@ -10,3 +10,5 @@
 
 
 # Bill Of Materials
+
+![BOM](https://github.com/C-Division-2019-2020-Odd/Repo-10/blob/master/IMG_20191209_194535%20(1).jpg?raw=true)
