@@ -12,6 +12,7 @@
 
 
 # Entire system
+![](https://github.com/C-Division-2019-2020-Odd/Repo-10/blob/master/full.PNG?raw=true)
 
 
 
