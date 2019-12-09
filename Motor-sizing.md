@@ -40,20 +40,6 @@ Selected motors with their RPM,voltage requirement and current consumption:
 
 |Sl.no|Selected motor type|RPM|Current consumption|Voltage requirement|
 |--|--|--|--|--|
-|1|||||
-|2|||||
-|3|||||
-|4|||||
+|1|DC|60|1|12|
+|2|DC|30|1|12|
 
-### JUSTIFICATION:
-1.Mass of bottle
-2.Mass of bottle cap
-3.Mass of Acrylic sheet
-
-### TOTAL MASS:
-1.Mass of bottle
-2.Mass of bottle cap
-3.Mass of Acrylic sheet
-
-Torque(T)=Total mass*12
-therefore,load torque=
